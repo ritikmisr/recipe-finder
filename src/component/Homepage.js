@@ -19,9 +19,7 @@ const Homepage = (e) => {
                 <button type="submit" onClick={handleClick} style={styles.button}>Get Ingredients</button><br /><br />
                 <h2>Type a Dish Name to Search for its Ingredients</h2>
                 {
-                    errorMessage ?
-                        <p>{errorMessage}</p> :
-                        null
+                    errorMessage && <p>{errorMessage}</p> 
                 }
             </div>
                 <ResultList data={result} />
